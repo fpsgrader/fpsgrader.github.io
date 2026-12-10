@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://vadyabazhenov007-art.github.io/sitemap.xml

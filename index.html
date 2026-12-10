@@ -1,0 +1,475 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPSgrader — оптимизация Windows и настройка игр</title>
+  <meta name="description" content="FPSgrader находит, почему игры тормозят, и исправляет это в один клик — с точкой отката. Windows 10/11. Бесплатно, Pro — 200 ₽ навсегда.">
+  <link rel="canonical" href="https://vadyabazhenov007-art.github.io/">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FPSgrader">
+  <meta property="og:title" content="FPSgrader — больше FPS, меньше лагов">
+  <meta property="og:description" content="Диагностика, оптимизация и тюнинг игр в одном окне. Всё обратимо. Бесплатно, Pro — 200 ₽ навсегда.">
+  <meta property="og:url" content="https://vadyabazhenov007-art.github.io/">
+  <meta property="og:image" content="https://vadyabazhenov007-art.github.io/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FPSgrader — больше FPS, меньше лагов">
+  <meta name="twitter:description" content="Диагностика, оптимизация и тюнинг игр в одном окне. Всё обратимо.">
+  <meta name="twitter:image" content="https://vadyabazhenov007-art.github.io/assets/og-cover.jpg">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preload" as="image" href="assets/shots/home-dark.webp" imagesrcset="assets/shots/home-dark-760.webp 760w, assets/shots/home-dark.webp 1525w" imagesizes="(max-width: 980px) 92vw, 560px">
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FPSgrader",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "inLanguage": "ru",
+    "description": "Оптимизация Windows и настройка игр: диагностика лагов, обратимые твики, профили игр, замер FPS.",
+    "downloadUrl": "https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe",
+    "offers": [
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "RUB" },
+      { "@type": "Offer", "name": "Pro lifetime", "price": "200", "priceCurrency": "RUB" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="FPSgrader — на главную">
+        <img src="assets/logo.png" width="38" height="38" alt="">
+        <span>FPSgrader</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#games">Игры</a>
+        <a href="#pro">Цены</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe">Скачать</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><span class="dot" aria-hidden="true"></span>Версия 2.6.0 · Windows 10/11</span>
+          <h1>Больше FPS.<br>Меньше лагов.</h1>
+          <p class="lead">FPSgrader находит, почему игры тормозят, и исправляет это в один клик. Перед каждым изменением создаётся профиль — всё можно вернуть.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Скачать бесплатно
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#pro">Купить Pro — 200 ₽</a>
+          </div>
+          <p class="micro">64 МБ · без установки · без регистрации</p>
+        </div>
+        <div class="hero-visual">
+          <div class="shot-frame">
+            <picture>
+              <source srcset="assets/shots/home-dark-760.webp 760w, assets/shots/home-dark.webp 1525w" sizes="(max-width: 980px) 92vw, 560px" type="image/webp">
+              <img src="assets/shots/home-dark.webp" width="1525" height="943" alt="Главный экран FPSgrader: оценка системы 66 из 100, проверенные параметры и кнопка «Оптимизировать»" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="trust" role="list">
+          <li><svg class="ti" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 21h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span><b>Windows 10 и 11</b><small>x64, права администратора</small></span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16v10H4z" stroke="currentColor" stroke-width="1.7"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span><b>Без установки</b><small>удаление — просто удалить папку</small></span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4 4v5h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Всё обратимо</b><small>профиль перед каждым изменением</small></span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6l-7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Обновления по SHA-256</b><small>скачанный файл сверяется</small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Что внутри</p>
+          <h2>Один инструмент вместо десяти программ</h2>
+          <p class="section-sub">Настройки системы, очистка, ремонт, автозагрузка и тюнинг игр — в одном окне. Всё, что можно сломать, можно и вернуть.</p>
+        </div>
+
+        <div class="features">
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21a9 9 0 1 0-9-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 12V7m0 5 4 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Оценка ПК 0–100</h3>
+            <p>Семь параметров: питание, Game DVR, память, диск, автозагрузка. Сразу видно, что тянет вниз.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>«Почему лагает?»</h3>
+            <p>Двенадцать проверок и топ причин вместо простыни настроек. У каждой — объяснение и исправление.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h10M18 7h2M4 17h2M10 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="7" r="2" stroke="currentColor" stroke-width="1.8"/><circle cx="8" cy="17" r="2" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <h3>Каталог настроек</h3>
+            <p>Безопасные, сильные и опасные функции с метками. Опасные — только после отдельного подтверждения.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6l-7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Профили и откат</h3>
+            <p>Перед изменением сохраняется копия. Вернуть можно одну операцию или всю точку восстановления.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3>Game Boost</h3>
+            <p>HAGS, MPO, FSO, отключение троттлинга, MMCSS и планировщик для игр — одним набором.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 8h16v11H4z" stroke="currentColor" stroke-width="1.8"/><path d="M8 8V5h8v3M8 13h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Тюнинг игр</h3>
+            <p>Rust, Dota 2 и CS2: пресеты, правка конфигов и копия оригинала на случай отката.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17h4l3-9 4 13 3-8h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Замер FPS</h3>
+            <p>Средний FPS, 1% и 0.1% low за 60 секунд. Сравнение «до/после» и карточка результата.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.4 4 5.6 4 9s-1.5 6.6-4 9c-2.5-2.4-4-5.6-4-9s1.5-6.6 4-9Z" stroke="currentColor" stroke-width="1.8"/></svg></div>
+            <h3>Сеть и DNS</h3>
+            <p>Пинг, джиттер и потери пакетов. Сравнение DNS-серверов и переключение с откатом.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap split">
+        <div class="split-copy">
+          <p class="eyebrow">Диагностика</p>
+          <h2>Не «список всего», а причины лагов</h2>
+          <p>Одна кнопка проверяет 12 параметров и показывает то, что действительно мешает: питание, Game DVR, память, место на диске, автозагрузку, драйверы и фоновые программы.</p>
+          <ul class="checks">
+            <li>Проверка только читает настройки, ничего не меняя</li>
+            <li>У каждой причины — понятное объяснение</li>
+            <li>Исправление попадает в профиль и откатывается</li>
+          </ul>
+        </div>
+        <div class="media">
+          <picture>
+            <source srcset="assets/shots/diag-light-760.webp 760w, assets/shots/diag-light.webp 1525w" sizes="(max-width: 980px) 92vw, 560px" type="image/webp">
+            <img src="assets/shots/diag-light.webp" width="1525" height="943" alt="Экран диагностики FPSgrader: 62 из 100, четыре замечания и кнопки исправления" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split split-reverse">
+        <div class="split-copy">
+          <p class="eyebrow">Оптимизация</p>
+          <h2>Сильные настройки — под замком</h2>
+          <p>Каталог настроек Windows и игр с метками <em>СИЛЬНОЕ</em>, <em>PRO</em> и <em>ОПАСНО</em>. Безопасные включены по умолчанию, опасные требуют отдельного подтверждения.</p>
+          <ul class="checks">
+            <li>Пресеты «По умолчанию», «Оптимальное» и «Максимум»</li>
+            <li>HAGS, MPO, FSO, троттлинг, MMCSS, приоритеты</li>
+            <li>Проверка изменений перед применением</li>
+          </ul>
+        </div>
+        <div class="media">
+          <picture>
+            <source srcset="assets/shots/tweaks-dark-760.webp 760w, assets/shots/tweaks-dark.webp 1525w" sizes="(max-width: 980px) 92vw, 560px" type="image/webp">
+            <img src="assets/shots/tweaks-dark.webp" width="1525" height="943" alt="Список твиков FPSgrader с метками СИЛЬНОЕ и PRO" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="games">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Игровой тюнинг</p>
+          <h2>Настройки под конкретную игру</h2>
+          <p class="section-sub">Укажите папку — FPSgrader сохранит копию конфига и предложит пресеты «Лёгкая», «Средняя» и «Максимальная». Вернуть всё можно одной кнопкой.</p>
+        </div>
+        <figure class="wide-shot">
+          <picture>
+            <source srcset="assets/shots/tuning-dark-760.webp 760w, assets/shots/tuning-dark.webp 1525w" sizes="(max-width: 1160px) 92vw, 1080px" type="image/webp">
+            <img src="assets/shots/tuning-dark.webp" width="1525" height="943" alt="Каталог игр FPSgrader: Rust, Dota 2, Counter-Strike 2, Apex Legends, PUBG и Rainbow Six Siege" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Rust, Dota 2 и CS2 уже доступны. Apex Legends, PUBG и Rainbow Six Siege — скоро.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Результат</p>
+          <h2>Цифры вместо ощущений</h2>
+          <p class="section-sub">Замер длится 60 секунд: приложение показывает не только средний FPS, но и 1% и 0.1% low — именно редкие провалы дают ощущение дёрганости.</p>
+        </div>
+        <div class="result-grid">
+          <div class="result-card">
+            <picture>
+              <source srcset="assets/shots/result-card-540.webp 540w, assets/shots/result-card.webp 1080w" sizes="(max-width: 900px) 80vw, 420px" type="image/webp">
+              <img src="assets/shots/result-card.webp" width="1080" height="1080" alt="Карточка замера FPS в Rust: 144 кадра в среднем, 135 в 1% low, 126 в 0.1% low, сравнение до и после" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="result-copy">
+            <h3>Замер «до» и «после»</h3>
+            <p>Отметьте замер как «До» или «После» — приложение посчитает разницу по всем трём значениям. История хранится локально и никуда не отправляется.</p>
+            <p>После замера нажмите «Карточка» — получится PNG с игрой, железом и результатом. Можно сохранить или сразу вставить в Telegram.</p>
+            <p class="fine">Запись идёт через <a href="https://github.com/GameTechDev/PresentMon" rel="noopener">PresentMon</a> (Intel, MIT). Он уже встроен в приложение — устанавливать ничего не нужно.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="duo">
+          <article class="card card-shot">
+            <div class="card-head">
+              <h3>Сеть без сюрпризов</h3>
+              <p>Пинг до роутера и публичных серверов, джиттер и потери пакетов. Сравнение DNS и переключение на самый быстрый — с откатом.</p>
+            </div>
+            <picture>
+              <source srcset="assets/shots/net-dark-760.webp 760w, assets/shots/net-dark.webp 1525w" sizes="(max-width: 900px) 92vw, 540px" type="image/webp">
+              <img src="assets/shots/net-dark.webp" width="1525" height="943" alt="Проверка сети FPSgrader: пинг до роутера и серверов, джиттер, потери и сравнение DNS" loading="lazy" decoding="async">
+            </picture>
+          </article>
+          <article class="card card-shot">
+            <div class="card-head">
+              <h3>Тест системы</h3>
+              <p>Процессор, память и диск за 3–5 секунд. История замеров помогает понять, что изменилось после оптимизации.</p>
+            </div>
+            <picture>
+              <source srcset="assets/shots/bench-dark-760.webp 760w, assets/shots/bench-dark.webp 1525w" sizes="(max-width: 900px) 92vw, 540px" type="image/webp">
+              <img src="assets/shots/bench-dark.webp" width="1525" height="943" alt="Тест системы FPSgrader: результаты процессора, памяти и диска с историей" loading="lazy" decoding="async">
+            </picture>
+          </article>
+        </div>
+
+        <div class="reverse-note">
+          <div class="reverse-copy">
+            <h3>Любое изменение можно откатить</h3>
+            <p>Перед каждой операцией создаётся профиль: реестр, питание, задачи. В «Истории» видно, что и когда менялось — и можно вернуть это одной кнопкой.</p>
+          </div>
+          <picture class="reverse-shot">
+            <source srcset="assets/shots/history-dark-760.webp 760w, assets/shots/history-dark.webp 1525w" sizes="(max-width: 900px) 92vw, 520px" type="image/webp">
+            <img src="assets/shots/history-dark.webp" width="1525" height="943" alt="История профилей FPSgrader с кнопками экспорта, восстановления и удаления" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pro">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Цены</p>
+          <h2>Free — бесплатно. Pro — 200 ₽ навсегда.</h2>
+          <p class="section-sub">Без подписок и автосписаний. Pro покупается один раз и остаётся с вашим ПК.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="price-card">
+            <header>
+              <h3>Free</h3>
+              <p class="price">0 ₽</p>
+              <p class="price-note">без ограничения по времени</p>
+            </header>
+            <ul class="checks">
+              <li>Безопасные настройки и пресет «Оптимальное»</li>
+              <li>Диагностика и исправления в один клик</li>
+              <li>Автонастройка под видеокарту</li>
+              <li>Игровой тюнинг: базовые пресеты</li>
+              <li>Тест системы, сеть, история и откат</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe">Скачать</a>
+          </article>
+
+          <article class="price-card pro">
+            <span class="price-badge">один платёж</span>
+            <header>
+              <h3>Pro</h3>
+              <p class="price">200 ₽</p>
+              <p class="price-note">навсегда, ключ на ваш ПК</p>
+            </header>
+            <ul class="checks">
+              <li>Все продвинутые настройки и твики</li>
+              <li>HAGS, MPO, FSO, троттлинг, MMCSS</li>
+              <li>Пресеты «Максимум» для каждой рубрики</li>
+              <li>Полные игровые пресеты Rust, Dota 2, CS2</li>
+              <li>Рубрики «Компоненты» и «Задачи»</li>
+              <li>Все будущие обновления</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://t.me/FPSgrader">Купить в Telegram</a>
+            <p class="small-note">Оплата и выдача ключа — вручную в Telegram.</p>
+          </article>
+        </div>
+
+        <div class="license-row">
+          <div class="license-copy">
+            <h3>Как получить Pro</h3>
+            <ol class="steps">
+              <li><span>1</span><p>Скачайте FPSgrader и откройте «Лицензия Pro» — там ваш ID устройства.</p></li>
+              <li><span>2</span><p>Нажмите «Отправить ID в Telegram», оплатите 200 ₽ и получите ключ.</p></li>
+              <li><span>3</span><p>Вставьте ключ в приложение и нажмите «Активировать».</p></li>
+            </ol>
+            <p class="fine">Ключ бессрочный, привязан к ID устройства и проверяется офлайн. После переустановки Windows или смены железа ID меняется — напишите в Telegram, решим.</p>
+          </div>
+          <picture class="license-shot">
+            <source srcset="assets/shots/license-dialog.webp" type="image/webp">
+            <img src="assets/shots/license-dialog.webp" width="520" height="430" alt="Окно активации Pro: ID устройства, кнопка отправки в Telegram и поле для ключа" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="notice">
+          <div class="notice-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 3 20h18L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
+          </div>
+          <div class="notice-body">
+            <h2>Windows покажет предупреждение — это нормально</h2>
+            <p>EXE не подписан сертификатом подписи кода: он стоит от ~100 $ в год. Для небольшого проекта это ожидаемо и не значит, что внутри вирус.</p>
+            <ul class="checks tight">
+              <li>Скачивайте только со <a href="https://github.com/vadyabazhenov007-art/FPSgrader/releases">страницы релизов</a></li>
+              <li>Сверьте SHA-256 с файлом <code>SHA256.txt</code> из релиза</li>
+              <li>В SmartScreen нажмите «Подробнее» → «Выполнить в любом случае»</li>
+            </ul>
+            <p class="fine">FPSgrader не просит отключать антивирус и не устанавливает скрытых служб. История замеров и профили хранятся локально.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap faq-wrap">
+        <div class="section-head">
+          <p class="eyebrow">Вопросы</p>
+          <h2>Коротко о главном</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>FPSgrader действительно бесплатный?</summary>
+            <p>Да. Free-версия работает без ограничения по времени: диагностика, безопасные настройки, тест, сеть и профили. Pro за 200 ₽ открывает сильные твики и полные игровые пресеты.</p>
+          </details>
+          <details>
+            <summary>Что именно даёт Pro?</summary>
+            <p>Продвинутые настройки (HAGS, MPO, FSO, отключение троттлинга, MMCSS, планировщик игр), пресеты «Максимум» по категориям, полные игровые пресеты и рубрики «Компоненты» и «Задачи».</p>
+          </details>
+          <details>
+            <summary>Нужно ли что-то устанавливать?</summary>
+            <p>Нет. Скачайте ZIP, распакуйте в любую папку и запустите <code>FPSgrader.exe</code>. Удаление — просто удалить папку. Приложение работает без регистрации.</p>
+          </details>
+          <details>
+            <summary>Это безопасно для системы?</summary>
+            <p>Перед каждым изменением создаётся профиль с резервной копией. Опасные функции помечены и требуют отдельного подтверждения. Вернуть можно как отдельную операцию, так и всю точку восстановления.</p>
+          </details>
+          <details>
+            <summary>Ключ привязан к компьютеру?</summary>
+            <p>Да, к ID устройства. Проверка офлайн, ключ бессрочный. После переустановки Windows или замены железа ID меняется — в этом случае напишите в Telegram.</p>
+          </details>
+          <details>
+            <summary>Какие игры поддерживаются?</summary>
+            <p>Rust, Dota 2 и Counter-Strike 2 — уже доступны. Apex Legends, PUBG: BATTLEGROUNDS и Rainbow Six Siege появятся позже.</p>
+          </details>
+          <details>
+            <summary>Почему антивирус или SmartScreen ругается?</summary>
+            <p>Файл не подписан платным сертификатом, а утилиты оптимизации часто попадают под эвристику. Сверьте SHA-256 с релизом — если совпадает, файл тот самый.</p>
+          </details>
+          <details>
+            <summary>Как приходят обновления?</summary>
+            <p>Приложение само проверяет новую версию и показывает кнопку «Обновить». Скачанный файл сверяется по SHA-256, обновление ставится поверх старого.</p>
+          </details>
+          <details>
+            <summary>Как оплатить Pro?</summary>
+            <p>Напишите в <a href="https://t.me/FPSgrader">Telegram</a>, отправьте ID устройства и оплатите 200 ₽. Ключ выдаётся вручную после оплаты.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="changelog">
+      <div class="wrap changelog">
+        <div>
+          <p class="eyebrow">Обновления</p>
+          <h2>Что нового в 2.6.0</h2>
+          <ul class="checks">
+            <li>Светлая тема — переключается без перезапуска</li>
+            <li>Избранное и поиск Ctrl+K по настройкам, разделам и играм</li>
+            <li>Аудит железа: частота монитора, XMP/EXPO, двухканальный режим памяти</li>
+            <li>Первый запуск: «Новичок / Разбираюсь» и простой режим</li>
+          </ul>
+        </div>
+        <div class="changelog-side">
+          <a class="btn btn-ghost" href="https://github.com/vadyabazhenov007-art/FPSgrader/releases">Все версии и SHA-256</a>
+          <p class="fine">Каждый релиз — с контрольной суммой и заметками об изменениях.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta-band-inner">
+        <div>
+          <h2>Проверьте свой ПК за пару минут</h2>
+          <p>Оценка, диагноз и безопасная оптимизация — бесплатно. Pro навсегда — 200 ₽.</p>
+        </div>
+        <div class="cta-band-actions">
+          <a class="btn btn-primary btn-lg" href="https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe">Скачать бесплатно</a>
+          <a class="btn btn-ghost btn-lg" href="https://t.me/FPSgrader">Купить Pro</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/logo.png" width="34" height="34" alt="">
+          <span>FPSgrader</span>
+        </a>
+        <p>Оптимизация Windows и настройка игр в одном окне.</p>
+      </div>
+      <nav aria-label="Ссылки в подвале">
+        <h3>Продукт</h3>
+        <a href="#features">Возможности</a>
+        <a href="#games">Игры</a>
+        <a href="#pro">Цены</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div>
+        <h3>Ссылки</h3>
+        <a href="https://t.me/FPSgrader" rel="noopener">Telegram</a>
+        <a href="https://github.com/vadyabazhenov007-art/FPSgrader/releases" rel="noopener">Релизы</a>
+        <a href="https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe">Скачать</a>
+      </div>
+      <div>
+        <h3>Совместимость</h3>
+        <p class="small">Windows 10 и 11, x64.<br>Нужны права администратора.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 FPSgrader</p>
+      <p>Windows — товарный знак Microsoft Corporation. Проект не связан с Microsoft.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
