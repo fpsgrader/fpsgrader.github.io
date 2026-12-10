@@ -42,10 +42,11 @@ git push
 `https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest/download/FPSgrader.exe`
 всегда отдаёт последний `FPSgrader.exe` (имя файла в релизе не меняется).
 
-1. `index.html` — бейдж «Версия X.Y.Z» в hero.
-2. `index.html` — блок «Что нового» (секция `#changelog`).
-3. При необходимости — скриншоты (см. ниже).
-4. `sitemap.xml` — дата `lastmod`.
+1. `index.html` — блок «Что нового» (секция `#changelog`): заголовок и список.
+2. При необходимости — скриншоты (см. ниже).
+3. `sitemap.xml` — дата `lastmod`.
+
+В первом экране версия не указана («Актуальная версия»), поэтому бейдж менять не нужно.
 
 Цена и версия встречаются в тексте несколько раз (hero, тарифы, шаги, FAQ, CTA, JSON-LD).
 Найти все места:
