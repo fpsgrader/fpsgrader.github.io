@@ -1,7 +1,7 @@
 ﻿# FPSgrader — сайт
 
 **Живой сайт:** https://fpsgrader.github.io/
-**Репозиторий:** https://github.com/vadyabazhenov007-art/vadyabazhenov007-art.github.io
+**Репозиторий:** https://github.com/fpsgrader/fpsgrader.github.io
 
 Статический лендинг: без сборки, без зависимостей, без бэкенда.
 
@@ -16,14 +16,12 @@
 | `netlify.app` | ответ обрывается на ~21 КБ, сайт не грузится |
 | `surge.sh` | обрыв на ~15 КБ |
 
-Зеркала, которые уже задеплоены, но из РФ не работают:
-
-- Cloudflare Pages: `https://fpsgrader.pages.dev` — проект `fpsgrader` в аккаунте Cloudflare.
-- Netlify: `https://fpsgrader.netlify.app` — проект `fpsgrader`, доступ публичный.
+Зеркала на Cloudflare Pages (`fpsgrader.pages.dev`) и Netlify (`fpsgrader.netlify.app`)
+после проверки удалены — остался один рабочий адрес.
 
 **Важно:** правила GitHub Pages не разрешают использовать его как бесплатный хостинг коммерческого сайта.
-Это временное решение. Постоянное — свой домен (200–400 ₽/год), направленный на Cloudflare Pages:
-сайт там уже готов, а Cloudflare в РФ работает быстро.
+Это временное решение. Постоянное — свой домен (200–400 ₽/год); его можно направить на Cloudflare Pages
+(сайт придётся задеплоить заново) или на GitHub Pages, а Cloudflare в РФ работает быстро.
 
 ## Обновление сайта
 
