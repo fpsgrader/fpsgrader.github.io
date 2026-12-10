@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://vadyabazhenov007-art.github.io/sitemap.xml
+Sitemap: https://fpsgrader.github.io/sitemap.xml

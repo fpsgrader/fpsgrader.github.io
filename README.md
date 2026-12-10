@@ -1,6 +1,6 @@
-# FPSgrader — сайт
+﻿# FPSgrader — сайт
 
-**Живой сайт:** https://vadyabazhenov007-art.github.io/
+**Живой сайт:** https://fpsgrader.github.io/
 **Репозиторий:** https://github.com/vadyabazhenov007-art/vadyabazhenov007-art.github.io
 
 Статический лендинг: без сборки, без зависимостей, без бэкенда.
